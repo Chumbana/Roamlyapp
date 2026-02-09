@@ -1,0 +1,194 @@
+body{
+    background-color:black;
+    font-family:'Times New Roman', Times, serif
+}
+.navbar{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: white;
+    font-weight: 40px;;
+}
+.nav-links{
+     list-style: none;
+        display: flex;
+        flex-wrap:wrap;
+        gap:20px;
+        font-size:30px;
+
+}
+a{
+    text-decoration: none;
+
+}
+.hero{
+    height:450px;
+    background-image: url("/image.png");
+    text-align: center;
+    color:white;
+    padding-top:150px;
+
+}
+.btn{
+    background-color: black;
+    color:white;
+    padding:10px 20px;
+    display:inline-block;
+    margin-top:20px;
+    font-weight: bold;
+}
+.about{
+    padding: 30px 20px 50px 5px;
+    text-align: center;
+    color:white;
+}
+.abt-layout{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    text-align: left;
+    line-height: 30px ;
+    color:white;
+
+}
+.value{
+    background-color: rgb(128, 162, 224);
+}
+.features-title{
+    text-align: center;
+    padding: 20px;
+    color:white;
+}
+.pp{
+    text-align: center;
+    padding: 0px 20px 20px 20px; 
+    font-family: italic; 
+    color:white;  
+}
+.value-flex{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding:30px;
+    margin:auto;
+    align-content: center;
+    border:5px solid rgb(93, 101, 216);
+    text-align:justify;
+
+}
+.value-card img:hover{
+    transform:scale(1.05);
+    margin: 10px;
+    transition:0.3s ease-in-out;}
+
+.dest{
+    padding: 30px 20px 50px 5px;
+}
+.dest-layout{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:20px;
+    
+}
+.dest-card{
+    border: 1px solid halfgray;
+    padding: 10px;
+    text-align: center;
+    gap:35px;
+    color:white;
+
+}
+.contact{
+    background-color:rgb(61, 83, 124);
+    padding: 30px 20px 50px 5px;
+}
+.contact-card{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding:20px;
+    margin:auto;
+    border:2px solid black;
+    width:400px;
+    background-color: white;
+
+}
+.dest-card:hover img{
+    tranform:scale(1.05);
+    margin: 20px;
+    transition:0.3s ease-in-out;
+.item{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap:10px;
+    width:30x;
+}
+
+}
+label{
+    display:block;
+}
+input{
+    width:100%;
+    font-size:23px;
+    padding:1px;
+    margin:0%;
+}
+textarea{
+    width:100%;
+    font-size:23px;
+    padding:10px;
+    margin:0%;
+}
+button{
+    background-color: blue;
+    color:white;
+    padding:10px 20px;
+    display:inline-block;
+    margin-top:20px;
+    font-weight: bold;
+    align-items: center;
+    border-radius: 10px;
+}
+.text{
+    text-align:center;
+}
+.footer{
+    color:rgb(194, 57, 57);
+    text-align:center;
+    padding:20px;
+}
+@media screen and (max-width: 768px) {
+    .abt-layout {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .dest-layout {
+        grid-template-columns: 1fr;
+    }
+
+    
+}
+@media screen (and max 40px){
+.navbar{
+    flex-direction: column;
+    align-items: flex-start;
+    
+}
+.navbar img{
+    margin: auto;
+    margin-bottom: 10px;
+}
+.nav-links{
+    flex-direction: column;
+    gap: 10px;
+    font-size:30px;
+}
+.hero{
+    font-size:30px;
+
+}
+}
